@@ -1,0 +1,45 @@
+body {
+    background-color: #121212;
+    color: gray;
+    overflow: hidden;
+}
+button {
+    color: white;
+    background-color: gray;
+
+}
+.div {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 700px;
+    flex-direction: column;
+}
+nav {
+    display: flex;
+    gap: 150px;
+    margin: 3%;
+}
+a {
+    color: gray;
+    margin-top: 2.5%;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+    color: aqua;
+}
+.başlık {
+    margin-top: 0%;
+
+}
+.hello {
+    display: flex;
+    margin-top: -40%;
+}
+.fotoğraflar {
+    margin-bottom: 15%;
+}
+.img:hover {
+    background-color: aqua;
+}
